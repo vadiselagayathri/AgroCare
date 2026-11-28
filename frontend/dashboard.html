@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Dashboard — AgroCare</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="dash_welcome">Welcome to AgroCare</h1>
+      <p id="dash-farmer-greeting" data-i18n="dash_subtitle"></p>
+    </div>
+  </section>
+
+  <main class="container page-body">
+    <!-- Top Stats -->
+    <div class="grid-3" style="margin-bottom:2rem;">
+      <div class="card">
+        <span style="color:var(--ink-500); font-size:0.88rem;" data-i18n="dash_total_analyses">Total Analyses</span>
+        <div id="stat-total-analyses" style="font-size:2rem; font-weight:800; color:var(--forest-800);">0</div>
+      </div>
+      <div class="card">
+        <span style="color:var(--ink-500); font-size:0.88rem;" data-i18n="dash_selected_lang">Selected Language</span>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-top:0.4rem;">
+          <strong id="stat-selected-lang" style="font-size:1.25rem; color:var(--forest-800);">English</strong>
+          <select id="dash-lang-select" class="lang-select">
+            <option value="en">English</option>
+            <option value="te">తెలుగు</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <span style="color:var(--ink-500); font-size:0.88rem;" data-i18n="dash_ai_status">AI Model Status</span>
+        <div id="stat-ai-status" style="margin-top:0.5rem;">Checking...</div>
+      </div>
+    </div>
+
+    <!-- 5 Dashboard Cards -->
+    <div class="grid-3" style="margin-bottom:2.25rem;">
+      <a href="detection.html" class="card card-hover" style="text-decoration:none;">
+        <div class="icon-badge">📷</div>
+        <h3 data-i18n="card_ai_detect">AI Plant Disease Detection</h3>
+        <p data-i18n="card_ai_detect_desc"></p>
+      </a>
+      <a href="symptom-checker.html" class="card card-hover" style="text-decoration:none;">
+        <div class="icon-badge">🩺</div>
+        <h3 data-i18n="card_symptom">Manual Symptom Checker</h3>
+        <p data-i18n="card_symptom_desc"></p>
+      </a>
+      <a href="diseases.html" class="card card-hover" style="text-decoration:none;">
+        <div class="icon-badge">📚</div>
+        <h3 data-i18n="card_library">Crop Disease Library</h3>
+        <p data-i18n="card_library_desc"></p>
+      </a>
+      <a href="history.html" class="card card-hover" style="text-decoration:none;">
+        <div class="icon-badge">🗂️</div>
+        <h3 data-i18n="card_history">Previous Analysis History</h3>
+        <p data-i18n="card_history_desc"></p>
+      </a>
+      <a href="diseases.html#recommendations" class="card card-hover" style="text-decoration:none;">
+        <div class="icon-badge">🌿</div>
+        <h3 data-i18n="card_recs">Agricultural Recommendations</h3>
+        <p data-i18n="card_recs_desc"></p>
+      </a>
+      <div class="card">
+        <div class="icon-badge">⚡</div>
+        <h3 data-i18n="dash_quick_actions">Quick Actions</h3>
+        <div style="display:flex; flex-direction:column; gap:0.55rem; margin-top:0.75rem;">
+          <a href="detection.html" class="btn btn-primary btn-sm" data-i18n="hero_btn_detect">Detect Crop Disease</a>
+          <a href="symptom-checker.html" class="btn btn-secondary btn-sm" data-i18n="nav_symptoms">Symptom Checker</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Analyses -->
+    <section>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <h2 style="margin:0; color:var(--forest-900);" data-i18n="dash_recent_title">Recent Analyses</h2>
+        <a href="history.html" class="btn btn-outline btn-sm" data-i18n="nav_history">History</a>
+      </div>
+      <div id="recent-analyses-box">
+        <div class="card">Loading...</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Symptom Checker — AgroCare</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="symptom_title">Manual Symptom Checker</h1>
+      <p data-i18n="symptom_subtitle"></p>
+    </div>
+  </section>
+
+  <main class="container page-body">
+    <div class="card" style="margin-bottom:2rem;">
+      <form id="symptom-form">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="symptom-crop" data-i18n="label_select_crop">Select Crop</label>
+            <select id="symptom-crop" class="form-control" required></select>
+          </div>
+          <div class="form-group">
+            <label for="symptom-lang" data-i18n="label_pref_lang">Preferred Language</label>
+            <select id="symptom-lang" class="form-control">
+              <option value="en">English</option>
+              <option value="te">తెలుగు (Telugu)</option>
+              <option value="hi">हिन्दी (Hindi)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="label_select_symptoms">Select Observed Symptoms</label>
+          <div id="symptom-checklist" class="symptom-grid"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="symptom-description" data-i18n="label_optional_desc">Additional Field Notes (Optional)</label>
+          <textarea id="symptom-description" class="form-control" placeholder="e.g., spots started on lower leaves after rain"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" data-i18n="btn_check_symptoms">Find Possible Matches</button>
+      </form>
+    </div>
+
+    <div id="symptom-results"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/symptom-checker.js"></script>
+</body>
+</html>

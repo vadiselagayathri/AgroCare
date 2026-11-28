@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" rx="28" fill="#EDF6EE"/>
+  <!-- Soft sky & sun -->
+  <circle cx="520" cy="95" r="46" fill="#FDE68A"/>
+  <circle cx="520" cy="95" r="62" fill="#FDE68A" fill-opacity="0.28"/>
+  <!-- Rolling farm hills -->
+  <path d="M0 330C120 270 250 285 380 325C490 358 570 330 640 300V460H0V330Z" fill="#95D5B2"/>
+  <path d="M0 375C160 335 310 355 460 390C540 408 600 395 640 380V460H0V375Z" fill="#2D6A4F"/>
+  <!-- Crop rows -->
+  <path d="M55 430C170 402 310 405 460 432" stroke="#52B788" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <path d="M120 448C240 422 390 426 560 448" stroke="#74C69D" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10"/>
+  <!-- Smartphone AI scanner card -->
+  <rect x="200" y="54" width="240" height="330" rx="28" fill="#1B4332"/>
+  <rect x="212" y="72" width="216" height="292" rx="18" fill="#FFFFFF"/>
+  <!-- Leaf inside scanner -->
+  <path d="M266 250C266 176 318 130 382 124C378 190 334 244 266 250Z" fill="#40916C"/>
+  <path d="M266 250C302 216 336 180 376 132" stroke="#D8F3DC" stroke-width="4" stroke-linecap="round"/>
+  <path d="M298 218L298 184M326 190L354 190" stroke="#D8F3DC" stroke-width="3" stroke-linecap="round"/>
+  <!-- Scan brackets -->
+  <path d="M242 135V115H262M398 135V115H378M242 252V272H262M398 252V272H378" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round"/>
+  <line x1="242" y1="192" x2="398" y2="192" stroke="#52B788" stroke-width="3" stroke-dasharray="6 6"/>
+  <!-- Language & result pills inside phone -->
+  <rect x="234" y="290" width="172" height="24" rx="12" fill="#D8F3DC"/>
+  <text x="320" y="306" text-anchor="middle" fill="#1B4332" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">AI Leaf Analysis • EN | తె | हिं</text>
+  <rect x="248" y="324" width="144" height="22" rx="11" fill="#1B4332"/>
+  <text x="320" y="339" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">MobileNetV2 Screening</text>
+  <!-- Side botanical leaves -->
+  <path d="M88 286C88 232 126 198 172 194C168 242 136 280 88 286Z" fill="#52B788"/>
+  <path d="M88 286C116 258 142 232 166 200" stroke="#1B4332" stroke-width="3" stroke-linecap="round"/>
+  <path d="M554 276C554 228 520 198 476 194C480 238 510 272 554 276Z" fill="#40916C"/>
+  <path d="M554 276C528 250 506 228 482 200" stroke="#D8F3DC" stroke-width="3" stroke-linecap="round"/>
+</svg>

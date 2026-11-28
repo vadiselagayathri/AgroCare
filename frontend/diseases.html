@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop Disease Library — AgroCare</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="library_title">Crop Disease Information Library</h1>
+      <p data-i18n="library_subtitle"></p>
+    </div>
+  </section>
+
+  <main class="container page-body">
+    <div class="card" style="margin-bottom:1.75rem;">
+      <div class="grid-2">
+        <div class="form-group" style="margin-bottom:0;">
+          <label for="library-search">Search diseases or symptoms</label>
+          <input id="library-search" type="search" class="form-control" placeholder="e.g., Blight, Blast, Rust, Tomato..." />
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label for="library-crop-filter" data-i18n="label_select_crop">Filter by Crop</label>
+          <select id="library-crop-filter" class="form-control">
+            <option value="">All Supported Crops</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="diseases-grid" class="grid-3">
+      <div class="card">Loading disease library...</div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/diseases.js"></script>
+</body>
+</html>

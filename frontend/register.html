@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — AgroCare</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <main class="container">
+    <div class="auth-wrapper card">
+      <h1 style="margin-top:0; color:var(--forest-900);" data-i18n="register_title">Create Farmer Account</h1>
+      <p style="color:var(--ink-500); margin-bottom:1.5rem;" data-i18n="register_subtitle"></p>
+
+      <div id="auth-alert" class="alert alert-danger hidden"></div>
+
+      <form id="register-form">
+        <div class="form-group">
+          <label for="reg-fullname" data-i18n="label_fullname">Full Name</label>
+          <input id="reg-fullname" type="text" class="form-control" required minlength="2" />
+        </div>
+        <div class="form-group">
+          <label for="reg-email" data-i18n="label_email">Email Address</label>
+          <input id="reg-email" type="email" class="form-control" required />
+        </div>
+        <div class="form-group">
+          <label for="reg-mobile" data-i18n="label_mobile">Mobile Number</label>
+          <input id="reg-mobile" type="tel" class="form-control" required placeholder="10-digit mobile number" />
+        </div>
+        <div class="form-group">
+          <label for="reg-language" data-i18n="label_pref_lang">Preferred Language</label>
+          <select id="reg-language" class="form-control">
+            <option value="en">English</option>
+            <option value="te">తెలుగు (Telugu)</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="reg-password" data-i18n="label_password">Password</label>
+          <input id="reg-password" type="password" class="form-control" required minlength="8" />
+        </div>
+        <div class="form-group">
+          <label for="reg-confirm" data-i18n="label_confirm_password">Confirm Password</label>
+          <input id="reg-confirm" type="password" class="form-control" required minlength="8" />
+        </div>
+        <button type="submit" id="register-submit-btn" class="btn btn-primary" style="width:100%;" data-i18n="btn_register">Create Account</button>
+      </form>
+
+      <p style="margin-top:1.25rem; text-align:center; font-size:0.92rem;">
+        Already registered? <a href="login.html" data-i18n="nav_login">Login</a>
+      </p>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

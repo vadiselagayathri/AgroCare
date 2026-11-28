@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — AgroCare</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="site-navbar"></div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="admin_title">AgroCare Admin Dashboard</h1>
+      <p data-i18n="admin_subtitle"></p>
+    </div>
+  </section>
+
+  <main class="container page-body">
+    <!-- Statistics -->
+    <div class="grid-4" style="margin-bottom:2rem;">
+      <div class="card"><span>Farmers</span><div id="adm-stat-farmers" style="font-size:1.8rem;font-weight:800;">0</div></div>
+      <div class="card"><span>Crops</span><div id="adm-stat-crops" style="font-size:1.8rem;font-weight:800;">0</div></div>
+      <div class="card"><span>Diseases</span><div id="adm-stat-diseases" style="font-size:1.8rem;font-weight:800;">0</div></div>
+      <div class="card"><span>Total Analyses</span><div id="adm-stat-analyses" style="font-size:1.8rem;font-weight:800;">0</div></div>
+    </div>
+
+    <!-- Admin Forms -->
+    <div class="grid-2" style="margin-bottom:2rem;">
+      <div class="card">
+        <h3>Add New Crop</h3>
+        <form id="admin-crop-form">
+          <div class="form-group">
+            <label for="adm-crop-name">Crop Name</label>
+            <input id="adm-crop-name" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="adm-crop-desc">Description</label>
+            <textarea id="adm-crop-desc" class="form-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">Add Crop</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Add New Disease</h3>
+        <form id="admin-disease-form">
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="adm-dis-crop">Crop</label>
+              <select id="adm-dis-crop" class="form-control" required></select>
+            </div>
+            <div class="form-group">
+              <label for="adm-dis-name">Disease Name</label>
+              <input id="adm-dis-name" class="form-control" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="adm-dis-label">Model Label (Optional, e.g., Tomato___Septoria_leaf_spot)</label>
+            <input id="adm-dis-label" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="adm-dis-desc">Description</label>
+            <textarea id="adm-dis-desc" class="form-control" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="adm-dis-causes">Causes</label>
+            <textarea id="adm-dis-causes" class="form-control" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="adm-dis-prevention">Prevention</label>
+            <textarea id="adm-dis-prevention" class="form-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">Save Disease</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:2rem;">
+      <div class="card">
+        <h3>Add Symptom & Link</h3>
+        <form id="admin-symptom-form">
+          <div class="form-group">
+            <label for="adm-sym-name">Symptom Name</label>
+            <input id="adm-sym-name" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="adm-sym-disease">Link to Disease (Optional)</label>
+            <select id="adm-sym-disease" class="form-control"></select>
+          </div>
+          <button type="submit" class="btn btn-secondary btn-sm">Add Symptom</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Add Management Recommendation</h3>
+        <form id="admin-rec-form">
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="adm-rec-disease">Disease</label>
+              <select id="adm-rec-disease" class="form-control" required></select>
+            </div>
+            <div class="form-group">
+              <label for="adm-rec-lang">Language</label>
+              <select id="adm-rec-lang" class="form-control">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="adm-rec-text">Recommendation Text</label>
+            <textarea id="adm-rec-text" class="form-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-secondary btn-sm">Add Recommendation</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:2rem;">
+      <h3>Manage Translations</h3>
+      <form id="admin-translation-form">
+        <div class="grid-4">
+          <div class="form-group">
+            <label for="adm-tr-type">Entity Type</label>
+            <select id="adm-tr-type" class="form-control">
+              <option value="disease">Disease</option>
+              <option value="crop">Crop</option>
+              <option value="symptom">Symptom</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="adm-tr-id">Entity ID</label>
+            <input id="adm-tr-id" type="number" min="1" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="adm-tr-lang">Language</label>
+            <select id="adm-tr-lang" class="form-control">
+              <option value="te">తెలుగు (te)</option>
+              <option value="hi">हिन्दी (hi)</option>
+              <option value="en">English (en)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="adm-tr-name">Translated Name</label>
+            <input id="adm-tr-name" class="form-control" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="adm-tr-desc">Translated Description (Optional)</label>
+          <textarea id="adm-tr-desc" class="form-control"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-sm">Save Translation</button>
+      </form>
+    </div>
+
+    <!-- Disease Management Table -->
+    <section style="margin-bottom:2rem;">
+      <h3>Manage Diseases</h3>
+      <div id="admin-diseases-table" class="table-wrap"></div>
+    </section>
+
+    <!-- Registered Farmers Table -->
+    <section>
+      <h3>Registered Users</h3>
+      <div id="admin-farmers-table" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
